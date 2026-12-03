@@ -1,0 +1,1 @@
+{"description":"Distributed blob storage emulation: consistent hashing, 3x replication, SHA-256 read repair, minimal-move rebalance","engines":{"node":">=20"},"license":"MIT","main":"src/index.js","name":"shardvault","scripts":{"start":"node src/server-main.js","test":"node --test"},"type":"module","version":"1.0.0"}
